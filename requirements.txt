@@ -1,0 +1,15 @@
+phidata 
+python-dotenv
+yfinance
+packaging
+psycopg2
+duckduckgo-search
+fastapi
+uvicorn
+groq
+openai
+sentence-transformers
+sqlalchemy
+pgvector
+psycopg[binary]
+pypdf
